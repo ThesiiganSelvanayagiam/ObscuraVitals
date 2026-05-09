@@ -1082,7 +1082,6 @@
 
         @media (max-width: 768px) {
             .sidebar { position: fixed; left: 0; top: 0; height: 100vh; z-index: 200; }
-            .sidebar.collapsed { width: 0; }
             .app-shell { overflow-x: hidden; }
             .metrics-grid { grid-template-columns: 1fr; }
             .two-col { grid-template-columns: 1fr; }
@@ -1335,13 +1334,6 @@
         <!-- Top Bar -->
         <header class="top-bar" role="banner">
             <div class="top-bar-left">
-                <button class="sidebar-toggle" id="sidebarToggle" title="Toggle navigation">
-                    <svg viewBox="0 0 24 24">
-                        <line x1="3" y1="6"  x2="21" y2="6"/>
-                        <line x1="3" y1="12" x2="21" y2="12"/>
-                        <line x1="3" y1="18" x2="21" y2="18"/>
-                    </svg>
-                </button>
                 <div>
                     <h1 id="view-title">Patient Vitals Overview</h1>
                     <p class="page-subtitle" id="view-subtitle">Secure Adaptive LSB Steganography Gateway · Encrypted Feed</p>
@@ -1696,12 +1688,6 @@
 </div><!-- /app-shell -->
 
 <script>
-    /* ── Sidebar toggle ── */
-    const sidebar = document.querySelector('.sidebar');
-    document.getElementById('sidebarToggle').addEventListener('click', () => {
-        sidebar.classList.toggle('collapsed');
-    });
-
     /* ── Navigation ── */
     const viewMeta = {
         overview: { title: 'Patient Vitals Overview',          subtitle: 'Secure Adaptive LSB Steganography Gateway · Encrypted Feed' },
